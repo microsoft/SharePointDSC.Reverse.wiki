@@ -56,7 +56,7 @@ The following Wiki Page lists all of the Resources that are included within the 
 * SPSecureStoreServiceApp ✔
 * SPServiceAppPool ✔
 * SPServiceAppProxyGroup
-* SPServiceAppSecurity
+* SPServiceAppSecurity ✔
 * SPServiceInstance ✔
 * SPSessionStateService ✔
 * SPShellAdmins ✖
