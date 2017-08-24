@@ -7,6 +7,7 @@ The following Wiki Page lists all of the Resources that are included within the 
 ## SharePointDSC Resources 
 
 * SPAccessServiceApp ✔
+* SPAccessServices2010
 * SPAlternateUrl ✔
 * SPAntivirusSettings ✔
 * SPAppCatalog ✔
@@ -35,6 +36,7 @@ The following Wiki Page lists all of the Resources that are included within the 
 * SPInstallPrereqs ✖
 * SPIrmSettings ✔
 * SPJoinFarm ✔ (Deprecated in 2.0)
+* SPMachineTranslationServiceApp
 * SPManagedAccount ✔
 * SPManagedMetaDataServiceApp ✔
 * SPManagedPath ✔
@@ -46,7 +48,10 @@ The following Wiki Page lists all of the Resources that are included within the 
 * SPPublishServiceApplication ✔
 * SPQuotaTemplate ✔
 * SPRemoteFarmTrust ✔
+* SPSearchAuthoritativePage
 * SPSearchContentSource ✔
+* SPSearchCrawlerImpactRule
+* SPSearchCrawlMapping
 * SPSearchCrawlRule ✔
 * SPSearchFileType ✔
 * SPSearchIndexPartition ✔
@@ -65,6 +70,7 @@ The following Wiki Page lists all of the Resources that are included within the 
 * SPSubscriptionSettingsServiceApp ✔
 * SPTimerJobState ✔
 * SPTrustedIdentityTokenIssuer ✔
+* SPTrustedRootAuthority
 * SPUsageApplication ✔
 * SPUserProfileProperty ✔
 * SPUserProfileSection ✔
