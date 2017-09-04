@@ -36,7 +36,7 @@ The following Wiki Page lists all of the Resources that are included within the 
 * SPInstallPrereqs ✖
 * SPIrmSettings ✔
 * SPJoinFarm ✔ (Deprecated in 2.0)
-* SPMachineTranslationServiceApp
+* SPMachineTranslationServiceApp ✔
 * SPManagedAccount ✔
 * SPManagedMetaDataServiceApp ✔
 * SPManagedPath ✔
