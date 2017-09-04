@@ -40,7 +40,7 @@ The following Wiki Page lists all of the Resources that are included within the 
 * SPManagedAccount ✔
 * SPManagedMetaDataServiceApp ✔
 * SPManagedPath ✔
-* SPOfficeOnlineServerBinding
+* SPOfficeOnlineServerBinding ✔
 * SPOutgoingEmailSettings ✔
 * SPPasswordChangeSettings ✔
 * SPPerformancePointServiceApp ✔
