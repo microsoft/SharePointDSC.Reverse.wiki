@@ -1,3 +1,4 @@
+<p>Starting with version 1.9.0.0, SharePointDSC.Reverse offer 3 distinct extraction modes: Lite, Default, and Full. Each mode will extract a different set of DSC Resources out of the existing SharePoint Farm. To specify an extraction mode, you can use the <strong>-Mode</strong> switch when calling the script. If the switch if not specified, then the default mode will be used.</p>
 <table>
 <tr><th>&nbsp;</th><th>Lite</th><th>Default</th><th>Full</th></tr>
 <tr>
