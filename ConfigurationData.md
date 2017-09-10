@@ -45,7 +45,7 @@
 <tr>
 <td>RequiredUsers</td>
 <td>This parameter is for information purpose only. It contains a list of all users that are NOT defined as managed account, but that have been identified within the extracted configuration (e.g. SPSite owner). In order for the DSC configuration to be properly applied to the destination environment, these accounts need to exist.</td>
-<td>@<em>@("contoso\user1", "contoso\user2")</em></td>
+<td><em>@("contoso\user1", "contoso\user2")</em></td>
 </tr>
 
 
