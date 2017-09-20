@@ -7,7 +7,7 @@ The following Wiki Page lists all of the Resources that are included within the 
 ## SharePointDSC Resources 
 
 * SPAccessServiceApp ✔
-* SPAccessServices2010
+* SPAccessServices2010 ✔
 * SPAlternateUrl ✔
 * SPAntivirusSettings ✔
 * SPAppCatalog ✔
