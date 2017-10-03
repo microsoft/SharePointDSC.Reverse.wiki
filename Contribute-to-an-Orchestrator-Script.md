@@ -29,4 +29,7 @@ In the example above, Feature 1 and Feature 2 are both branches that were create
 
 * The next step is not intuitive, but to create a new branch, simply start typing the name of the new branch you wish to create and press enter.![Create a new GitHub Branch](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/createbranch.png)
 
-          
+* This will automatically create the branch inside your Forked Repository. In order to validate that you are currently viewing file from the branch you just created, you should now see the Branch button listing the newly created branch on the Forked Repository's home page.![New Branch in GitHub](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/Branch1.png)
+
+3. Cloning the Newly Created Branch
+* In GitHub, cloning is the process of "downloading" the content of a branch onto your local machine for editing. My recommendation here will be to download and install the GitHub client for Windows https://desktop.github.com/. It just makes thing a lot easier than having to deal with the console Git client (or even the VSCode built-in tools for that matter).
