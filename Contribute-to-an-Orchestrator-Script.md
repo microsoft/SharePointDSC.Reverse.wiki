@@ -31,5 +31,31 @@ In the example above, Feature 1 and Feature 2 are both branches that were create
 
 * This will automatically create the branch inside your Forked Repository. In order to validate that you are currently viewing file from the branch you just created, you should now see the Branch button listing the newly created branch on the Forked Repository's home page.![New Branch in GitHub](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/Branch1.png)
 
-3. Cloning the Newly Created Branch
-* In GitHub, cloning is the process of "downloading" the content of a branch onto your local machine for editing. My recommendation here will be to download and install the GitHub client for Windows https://desktop.github.com/. It just makes thing a lot easier than having to deal with the console Git client (or even the VSCode built-in tools for that matter).
+3. **Cloning the Forked Repository**
+* In GitHub, cloning is the process of "downloading" the content of a branch onto your local machine for editing. My recommendation here will be to download and install the GitHub client for Windows https://desktop.github.com/. It just makes things a lot easier than having to deal with the console Git client (or even the VSCode built-in tools for that matter).
+
+* Open GitHub for Windows, and select **File > Clone Repository...**.![Clone Repository](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/CloneRepo.png)
+
+* In the Clone a Repository dialogue, select the **URL** tab and provide the URL to your Forked Repository, as well as a local path where the content of the repository is going to be downloaded locally. Click on the **Clone** button. ![Clone Github Repository by URL](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/Clone.png)
+
+* Wait for the cloning to finish. ![Cloning GitHub Repository in Progress](https://i1.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/cloning.png)
+
+* You now have a local copy of the repository on your local machine.
+
+4. **Changing Branches**
+* Once you have cloned the Forked Repository onto your local machine, you can easily go and change Branch by simply clicking on the **Current Branch** at the top of the GitHub client for Windows and by selecting the branch you wish to work on.![Changing Branch from a Cloned Github Repository](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/BranchSelection.png)
+
+* The moment you change branch from the GitHub client, the file that are located in the directory where you cloned the Forked Repository's content will get updated with the content for that branch. When dealing with Git, you always work in the same clone repository. The fact that you have multiple branches existing in a clone repository doesn't mean that you will have multiple copies of the files on the machine. You control what version of the files will be in that local repository by changing the current Branch in the GitHub client for Windows.
+
+5. **Making Changes**
+* Once you made sure the branch representing the feature or the issue you are about to work on is selected in the Current Branch of the GitHub client for Windows, you can go ahead and start making changes to the local files. I personally recommend editing the files in Visual Studio Code (https://code.visualstudio.com/), but using other tools such as the PowerShell Integrated Script Editor (ISE) or even other Scripting Editor tool will work just as good.
+
+6. **Committing Changes**
+* Committing changes in the context of Git means saving the changes in the currently selected branch, but **locally**. Git keeps some sort of a local database when a repository is cloned, and upon committing changes, these are saved back to the local database. So for example, if you are working on multiple changes in various branches at the same time, you want to make sure you commit your changes to the current branch before using the GitHub client for Windows to change branch. Otherwise your changes will get overwritten by the changes in the newly selected branch (remember that changing a branch updates the local files).
+
+* To commit a change, once the changes are made to the files, open the GitHub Client for Windows. the client should be smart enough to automatically detect that changes have been made.![File changed in GitHub](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/Changed-File.png)
+
+* Once changes are detected in the GitHub client for Windows, you will be allowed to give a Summary and a Description for the changes you are about to commit, and to commit them back to the local database by clicking on the **Commit To** button.![Commit back changes](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/commit.png)
+
+7. **Push Committed Changes Back to GitHub**
+* Now the changes have been committed back to the local database, we need to Push them up back into GitHub. To do so, we need to click on the **Push Origin** button at the top of the GitHub client for Windows.![Push Changes back to GitHub](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/Push.png)
