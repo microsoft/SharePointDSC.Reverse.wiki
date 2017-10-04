@@ -81,4 +81,12 @@ In the example above, Feature 1 and Feature 2 are both branches that were create
 
 * We are almost there, we now need to create yet another Pull Request, this time to merge the changes we just merged into our Forked Repository's Master branch back into the Main Repository's Master branch. From the GitHub client, select once again the **Branch > Create pull request** option.![Initiate Pull Request](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/Initiate-Pull-Request-1.png)
 
-* This time around, in the Pull Request online form, make sure the left branch (
+* This time around, in the Pull Request online form, make sure the left branch (base fork:) is pointing to the Main Repository's Master branch, and that the right one (head fork:) is set to your Forked Repository's Master branch.![Merging Master branches in GitHub](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/lastpr.png)
+
+* Click on the green **Create pull request** button.
+
+* Provide a Summary and a Description for your Pull Request, and click on the green **Create pull request** button yet again.![Initiate last pull request](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/fini.png)
+
+* At that point, you are done! The Orchestrator Script's team will review your changes, provide feedback if required, and will merge the changes back into the official Main Repository.
+
+Thanks for contributing to ReverseDSC!
