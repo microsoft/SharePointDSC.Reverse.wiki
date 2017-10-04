@@ -59,3 +59,26 @@ In the example above, Feature 1 and Feature 2 are both branches that were create
 
 7. **Push Committed Changes Back to GitHub**
 * Now the changes have been committed back to the local database, we need to Push them up back into GitHub. To do so, we need to click on the **Push Origin** button at the top of the GitHub client for Windows.![Push Changes back to GitHub](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/Push.png)
+
+* To validate that your recent changes have been successfully uploaded back into GitHub, navigate to the main page of your Forked Repository, and make sure you select the branch in which you just uploaded (PUSHED) you changes back into. You should see a mention at the top, in the history section, that lists your latest changes that have been successfully uploaded back into GitHub.![Successful commit back into GitHub](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/successcommit.png)
+
+8. **Merging the Changes back into Your Master Branch**
+* As explained in step 2 above, the operation of merging two branches together in Git is called a Pull Request. In our case we discussed that once you are done making changes in your branch, inside your Forked Repository, that 2 Pull Requests have to happen before your changes make it back into the Main Repository.
+
+* The first Pull Request will merge the changes in your Feature/Issue specific branch, back into your Forked Repository's Master branch. To initiate a Pull Request, click on the **Branch** menu inside the GitHub client for Windows, and select the **Create pull request** option.![Initiating a Pull Request in GitHub for Windows](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/Initiate-Pull-Request-1.png)
+
+* This will launch the GitHub Pull request form in the browser. Make sure you update the left drop down menu (base:) to point to your Forked Repository's Master Branch.![Select Forked Repository's Master branch as base](https://i1.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/select-source.png)
+
+* Make sure that the right hand drop down menu (compare:) has your feature/issue specific branch selected.![Compare Branch in GitHub](https://i0.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/comparebranch.png)
+
+* Now that both the base and compare branches have been properly selected, you can initiate the Pull Request by clicking on the **Create pull request** button.![Create Pull Request](https://i1.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/createpull.png)
+
+* If all goes well and no conflicts were detected, GitHub will offer you the option to **Merge pull request**. Click on that green button to initiate the merge operation. ![Merge Pull Request in Github](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/Merge.png)
+
+* This will prompt you to confirm your intentions. Click on the **Confirm merge** green button.![Confirm Merge in GitHub](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/confirmmerge.png)
+
+* At this point, your changes have been successfully merged back into the Master branch of your Forked Repository, and chances are you no longer need that Feature/Issue specific branch. You can simply delete it by clicking the purple **Delete branch** button that GitHub presents to you.![Delete GitHub Merged Branch](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/Delete-Branch.png)
+
+* We are almost there, we now need to create yet another Pull Request, this time to merge the changes we just merged into our Forked Repository's Master branch back into the Main Repository's Master branch. From the GitHub client, select once again the **Branch > Create pull request** option.![Initiate Pull Request](https://i2.wp.com/nikcharlebois.com/wp-content/uploads/2017/10/Initiate-Pull-Request-1.png)
+
+* This time around, in the Pull Request online form, make sure the left branch (
