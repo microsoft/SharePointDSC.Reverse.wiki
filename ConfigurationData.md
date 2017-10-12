@@ -23,7 +23,7 @@
 
 <tr>
 <td>ServiceInstances</td>
-<td>Array of Hashtable that contains the list of services on the server and whether they are enabled or disabled. MinRole will take precedence over these values if the ServeeRole is not set to Custom.</td>
+<td>Array of Hashtable that contains the list of services on the server and whether they are enabled or disabled. MinRole will take precedence over these values in SharePoint 2016+ if the ServerRole parameter is not set to Custom.</td>
 <td><em>@(</br>
             @{</br>
                 Ensure = "Absent";</br>
