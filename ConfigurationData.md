@@ -36,7 +36,7 @@
             @{</br>
                 Ensure = "Absent";</br>
                 Name = "App Management Service";</br>
-            }</em></tr>
+            })</em></tr>
 </tr>
 
 <tr>
