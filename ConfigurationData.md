@@ -98,7 +98,7 @@
 
 
 <tr>
-<td>SecureStoreFailOvverDatabaseServer</td>
+<td>SecureStoreFailOverDatabaseServer</td>
 <td>Name of the SQL Server that hosts the FailOver database for your SharePoint Farm's Secure Store Service Application.</td>
 <td><em>"SQLServer2014\SPServices"</em></td>
 </tr>
