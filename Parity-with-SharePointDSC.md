@@ -31,20 +31,34 @@ The following Wiki Page lists all of the Resources that are included within the 
 * SPFarmSolution ✔
 * SPFeature ✔
 * SPHealthAnalyzerRuleState ✔
-* SPInstall ✖
+* SPInstall ✔
 * SPInstallLanguagePack ✖
-* SPInstallPrereqs ✖
+* SPInstallPrereqs ✔
 * SPIrmSettings ✔
 * SPJoinFarm ✔ (Deprecated in 2.0)
+* SPLogLevel
 * SPMachineTranslationServiceApp ✔
 * SPManagedAccount ✔
 * SPManagedMetaDataServiceApp ✔
+* SPManagedMetadataServiceAppDefault
 * SPManagedPath ✔
+* SPMinRoleCompliance
 * SPOfficeOnlineServerBinding ✔
 * SPOutgoingEmailSettings ✔
 * SPPasswordChangeSettings ✔
 * SPPerformancePointServiceApp ✔
+* SPPowerPointAutomationServiceApp
 * SPProductUpdate ✖ (Should slipstream the installation Media)
+* SPProjectServerAdditionalSettings
+* SPProjectServerADResourcePoolSync
+* SPProjectServerGlobalPermissions
+* SPProjectServerGroup
+* SPProjectServerLicense
+* SPProjectServerPermissionMode
+* SPProjectServerServiceApp
+* SPProjectServerTimeSheetSettings
+* SPProjectServerUserSyncSettings
+* SPProjectServerWssSettings
 * SPPublishServiceApplication ✔
 * SPQuotaTemplate ✔
 * SPRemoteFarmTrust ✔
@@ -62,6 +76,7 @@ The following Wiki Page lists all of the Resources that are included within the 
 * SPServiceAppPool ✔
 * SPServiceAppProxyGroup
 * SPServiceAppSecurity ✔
+* SPServiceIdentity
 * SPServiceInstance ✔
 * SPSessionStateService ✔
 * SPShellAdmins ✖
@@ -80,16 +95,20 @@ The following Wiki Page lists all of the Resources that are included within the 
 * SPUserProfileSyncService ✔
 * SPVisioServiceApp ✔
 * SPWeb ✔
+* SPWebAppAuthentication
 * SPWebAppBlockedFileTypes ✔
 * SPWebAppGeneralSettings ✔
 * SPWebApplication ✔
 * SPWebApplicationAppDomain ✔
 * SPWebApplicationExtension ✔
+* SPWebAppPeoplePickerSettings
 * SPWebAppPermissions ✔
 * SPWebAppPolicy ✔
 * SPWebAppProxyGroup ✔
 * SPWebAppSiteUseAndDeletion ✔
+* SPWebAppSuiteBar
 * SPWebAppThrottlingSettings ✔
 * SPWebAppWorkflowSettings ✔
 * SPWordAutomationServiceApp ✔
+* SPWorkflowService
 * SPWorkManagementServiceApp ✔
