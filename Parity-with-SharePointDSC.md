@@ -23,6 +23,7 @@ The following Wiki Page lists all of the Resources that are included within the 
 * SPDatabaseAAG ✔
 * SPDesignerSettings ✔
 * SPDiagnosticLoggingSettings ✔
+* SPDiagnosticsProvider
 * SPDistributedCacheService ✔
 * SPExcelServiceApp ✔
 * SPFarm ✔
@@ -31,6 +32,7 @@ The following Wiki Page lists all of the Resources that are included within the 
 * SPFarmSolution ✔
 * SPFeature ✔
 * SPHealthAnalyzerRuleState ✔
+* SPInfoPathFormsServiceConfig
 * SPInstall ✔
 * SPInstallLanguagePack ✖
 * SPInstallPrereqs ✔
@@ -49,6 +51,7 @@ The following Wiki Page lists all of the Resources that are included within the 
 * SPPerformancePointServiceApp ✔
 * SPPowerPointAutomationServiceApp
 * SPProductUpdate ✖ (Should slipstream the installation Media)
+* SPProjectServerADResourcePoolSync
 * SPProjectServerAdditionalSettings
 * SPProjectServerADResourcePoolSync
 * SPProjectServerGlobalPermissions
@@ -64,15 +67,16 @@ The following Wiki Page lists all of the Resources that are included within the 
 * SPRemoteFarmTrust ✔
 * SPSearchAuthoritativePage
 * SPSearchContentSource ✔
-* SPSearchCrawlerImpactRule
 * SPSearchCrawlMapping
 * SPSearchCrawlRule ✔
+* SPSearchCrawlerImpactRule
 * SPSearchFileType ✔
 * SPSearchIndexPartition ✔
 * SPSearchResultSource ✔
 * SPSearchServiceApp ✔
 * SPSearchTopology ✔
 * SPSecureStoreServiceApp ✔
+* SPSecurityTokenServiceConfig
 * SPServiceAppPool ✔
 * SPServiceAppProxyGroup
 * SPServiceAppSecurity ✔
@@ -98,9 +102,6 @@ The following Wiki Page lists all of the Resources that are included within the 
 * SPWebAppAuthentication
 * SPWebAppBlockedFileTypes ✔
 * SPWebAppGeneralSettings ✔
-* SPWebApplication ✔
-* SPWebApplicationAppDomain ✔
-* SPWebApplicationExtension ✔
 * SPWebAppPeoplePickerSettings
 * SPWebAppPermissions ✔
 * SPWebAppPolicy ✔
@@ -109,6 +110,9 @@ The following Wiki Page lists all of the Resources that are included within the 
 * SPWebAppSuiteBar
 * SPWebAppThrottlingSettings ✔
 * SPWebAppWorkflowSettings ✔
+* SPWebApplication ✔
+* SPWebApplicationAppDomain ✔
+* SPWebApplicationExtension ✔
 * SPWordAutomationServiceApp ✔
 * SPWorkflowService
 * SPWorkManagementServiceApp ✔
