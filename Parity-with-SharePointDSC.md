@@ -23,7 +23,7 @@ The following Wiki Page lists all of the Resources that are included within the 
 * SPDatabaseAAG ✔
 * SPDesignerSettings ✔
 * SPDiagnosticLoggingSettings ✔
-* SPDiagnostic* SProvider
+* SPDiagnosticsProvider
 * SPDistributedCacheClientSettings
 * SPDistributedCacheService ✔
 * SPExcelServiceApp ✔
