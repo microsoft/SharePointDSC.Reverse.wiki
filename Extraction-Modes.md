@@ -358,13 +358,13 @@
 <tr>
 <td>SPUserProfileProperty</td>
 <td>&nbsp;</td>
-<td>✔</td>
+<td></td>
 <td>✔</td>
 </tr>
 <tr>
 <td>SPUserProfileSection</td>
 <td>&nbsp;</td>
-<td>✔</td>
+<td></td>
 <td>✔</td>
 </tr>
 <tr>
