@@ -260,6 +260,12 @@
 <td>✔</td>
 </tr>
 <tr>
+<td>SPSearchManagedProperty</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>✔</td>
+</tr>
+<tr>
 <td>SPSearchResultSource</td>
 <td>&nbsp;</td>
 <td>✔</td>
